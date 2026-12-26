@@ -8,6 +8,8 @@
 
 | Проект | Что внутри | Стек |
 | --- | --- | --- |
+| [«Гравитация»](https://fil666-ui.github.io/gravity/) | Песочница N тел: орбиты, двойные звёзды, галактика из 420 частиц, запуск тел мышью | HTML, CSS, JavaScript, Canvas 2D |
+| [«Атлас»](https://fil666-ui.github.io/atlas/) | Генератор процедурных карт: рельеф, реки, города, три стиля, экспорт PNG | HTML, CSS, JavaScript, Canvas 2D |
 | [«Пульс»](https://fil666-ui.github.io/portfolio/demos/pulse.html) | Драм-машина в браузере: 4 инструмента, 16 шагов, 3 рисунка, 65–170 BPM | HTML, CSS, JavaScript, Web Audio API |
 | [НАПРОКАТ](https://fil666-ui.github.io/portfolio/#naprokat) | Платформа аренды: каталог, расчёт, заявки, админка | Python, Flask, SQLite, Jinja |
 | [ПРОМАРЕНДА](https://fil666-ui.github.io/portfolio/#promarenda) | Сайт аренды спецтехники: каталог, калькулятор, Telegram-уведомления | Python, Flask, SQLite, Jinja |
@@ -16,4 +18,4 @@
 
 ## Навыки
 
-HTML · CSS · адаптивная вёрстка · JavaScript · Web Audio API · Python · Flask · SQLite · Jinja
+HTML · CSS · адаптивная вёрстка · JavaScript · Canvas 2D · Web Audio API · Python · Flask · SQLite · Jinja
